@@ -17,6 +17,11 @@
                         <p class="mb-0 small">Enter passenger details to predict survival</p>
                     </div>
                     <div class="card-body">
+                        {% if error %}
+                        <div class="alert alert-danger" role="alert">
+                            {{ error }}
+                        </div>
+                        {% endif %}
                         <form action="/predict" method="POST">
                             <!-- Passenger Class -->
                             <div class="mb-3">
